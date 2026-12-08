@@ -1,0 +1,13 @@
+.venv/
+.agents/
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+.pytest_cache/
+
+# Generated training and inference diagnostics
+/reports/label_quarantine.csv
+/reports/oos_residuals_f4.csv
+/reports/validation_pricing_decisions.csv
+/reports/inference_summary.json
